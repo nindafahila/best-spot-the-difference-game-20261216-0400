@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Tides — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="hud">
+    <div id="brand">
+      <h1>TWIN&nbsp;TIDES</h1>
+      <p id="scene-name">Harbour Dawn</p>
+    </div>
+    <div id="remain-box">
+      <span id="remain-count">10</span>
+      <span id="remain-label">differences<br>remain</span>
+    </div>
+    <div id="meters">
+      <div class="meter"><label>TIME</label><div id="time-bar"><i id="time-fill"></i></div><b id="time-text">2:30</b></div>
+      <div class="meter"><label>SCORE</label><b id="score-text">0</b><span id="combo-text"></span></div>
+      <div class="meter"><label>FOUND</label><span id="found-pips"></span></div>
+    </div>
+    <nav id="buttons">
+      <button id="hint-btn" type="button">Hint <kbd>H</kbd> · <span id="hint-count">3</span></button>
+      <button id="pause-btn" type="button">Pause <kbd>P</kbd></button>
+      <button id="sound-btn" type="button">Sound <kbd>M</kbd></button>
+    </nav>
+  </header>
+
+  <section id="panels">
+    <figure class="panel-wrap">
+      <canvas id="panel-a" width="560" height="420"></canvas>
+      <figcaption>THE MORNING PICTURE</figcaption>
+    </figure>
+    <div id="divider"><span>vs</span></div>
+    <figure class="panel-wrap">
+      <canvas id="panel-b" width="560" height="420"></canvas>
+      <figcaption>THE SAME PLACE, LATER</figcaption>
+    </figure>
+  </section>
+
+  <footer id="foot">
+    <p id="message">Click a difference in either picture. Wrong clicks cost 5 seconds.</p>
+    <ol id="level-dots"></ol>
+    <p id="keys">Mouse click · Arrow keys move the lens · <kbd>Enter</kbd> mark · <kbd>H</kbd> hint · <kbd>P</kbd> pause</p>
+  </footer>
+
+  <div id="overlay" hidden>
+    <div id="card">
+      <h2 id="card-title">Twin Tides</h2>
+      <p id="card-body"></p>
+      <div id="card-stars"></div>
+      <button id="card-btn" type="button">Start the hunt</button>
+    </div>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
